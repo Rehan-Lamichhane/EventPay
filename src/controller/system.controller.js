@@ -1,7 +1,7 @@
 import {getDateAndTime} from "../services/system.services.js"
 
 
-export const getstatus = (req,res)=>{
+export const getStatus = (req,res)=>{
     const dateTime = getDateAndTime();
     res.status(200).json({
         status:"OK",

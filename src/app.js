@@ -1,7 +1,7 @@
 import express from "express"
 import "dotenv/config.js" //importing dotenv to get sensitive data from .env file
-import systemRouter from "./routes/system.routes"
-import eventRouter from "./routes/events.routes "
+import systemRouter from "./routes/system.routes.js"
+import eventRouter from "./routes/events.routes.js "
 
 
 const app = express();
