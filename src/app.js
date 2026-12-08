@@ -7,6 +7,6 @@ import eventRouter from "./routes/events.routes.js "
 const app = express();
 
 app.use("/api/v1/system", systemRouter)
-app.use("/api/v1/events",eventRouter)
+app.use("/api/v1",eventRouter)
 
 export default app;
