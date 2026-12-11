@@ -11,7 +11,6 @@ export const getEvents = (req,res)=>{
 
 }
 export const getEventById = (req,res)=>{
-    console.log(req.params)
     const id =parseInt(req.params.id);
     const result = getEventByIdService(id);
     res.status(200).json({
