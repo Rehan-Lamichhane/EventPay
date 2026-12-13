@@ -3,9 +3,9 @@ import {getEvents, getEventById}  from "../controller/events.controller.js"
 
 const router = express.Router();
 
-router.get("/events",getEvents)
+router.get("/",getEvents)
 
-router.get("/events/:id",getEventById)
+router.get("/:id",getEventById)
 
 export default router;
 
