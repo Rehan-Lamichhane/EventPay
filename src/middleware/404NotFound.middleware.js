@@ -1,9 +1,6 @@
-import { ApiError } from "../utils/ApiError.js"
-
-export const routeError = (err,req,res,next)=>{
-    res.status(404).json({
-        status:"false",
-        message:"Bad Gateway",
-    })
-    // next()
-}
+export const notFoundMiddleware = (req, res, next) => {
+  res.status(404).json({
+    status: 404,
+    message: "Endpoint Not Found",
+  });
+};

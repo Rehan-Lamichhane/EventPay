@@ -3,7 +3,7 @@ import "dotenv/config.js" //importing dotenv to get sensitive data from .env fil
 import systemRouter from "./routes/system.routes.js"
 import eventRouter from "./routes/events.routes.js "
 import {loggerMiddleware} from "./middleware/logger.middleware.js"
-import { routeError } from "./middleware/404NotFound.middleware.js"
+import { notFoundMiddleware } from "./middleware/404NotFound.middleware.js"
 
 
 const app = express();
@@ -15,6 +15,6 @@ app.use(loggerMiddleware)
 app.use("/api/v1/system", systemRouter)
 app.use("/api/v1/events",eventRouter)
 
-app.use(routeError)
+app.use(notFoundMiddleware)
 
 export default app;

@@ -27,3 +27,8 @@ Date and Time: 13/12/2026-08:20:07 	 Method: GET 	 URL:/api/v1/eee
 Date and Time: 13/12/2026-08:24:20 	 Method: GET 	 URL:/api/v1/eee
 Date and Time: 13/12/2026-08:25:05 	 Method: GET 	 URL:/api/v1/system/about
 Date and Time: 13/12/2026-08:25:13 	 Method: GET 	 URL:/api/v1/system/about/ksks
+Date and Time: 14/12/2026-18:48:48 	 Method: GET 	 URL:/api/v1/system/about/ksks
+Date and Time: 14/12/2026-18:49:05 	 Method: GET 	 URL:/api/v1/events/1
+Date and Time: 14/12/2026-18:49:10 	 Method: GET 	 URL:/api/v1/events/9
+Date and Time: 14/12/2026-18:50:10 	 Method: GET 	 URL:/api/v1/
+Date and Time: 14/12/2026-18:50:21 	 Method: GET 	 URL:/
