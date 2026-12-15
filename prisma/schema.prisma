@@ -1,0 +1,35 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Events{
+  id String @id @default(uuid())
+  title String
+  description String
+  location String
+  date DateTime
+  createdAt DateTime 
+  updatedAt DateTime
+  type String
+  @@map("events") //maps the "Events" table to the "events" table in the database
+  
+}
+
+//All of these feilds are nullable by default.
+// To create a null feild, we use "?" after the data type.
+
+//migration
+//npx prisma migrate dev --name init
+//we can write anything in place of init, but it is a good practice to write the name of the migration.
